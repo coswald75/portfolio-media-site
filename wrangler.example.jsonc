@@ -1,0 +1,8 @@
+{
+  // Example configuration: static site served from the generated public/ tree.
+  // Build step: `python3 build.py` -> public/
+  "name": "media-site",
+  "compatibility_date": "2026-06-24",
+  "main": "worker.js",
+  "assets": { "directory": "public", "binding": "ASSETS" }
+}
